@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap');
+
+
+
+*{
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: url('../img/pexels-kampus-7289721.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    font-family: "Roboto Mono", monospace;
+}
+
+.containerAll{
+    display: flex;
+    flex-direction: column;
+    background-color: aqua;
+    width: 350px;
+    padding: 20px;
+    align-items: center;
+    margin-top: 30px;
+    border-radius: 10px;
+    background-color: rgba(240, 248, 255, 0.506);
+    height: 180px;
+}
+.containerAll > p{
+    text-align: center;
+}
+
+.containerInputs{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+.containerInputs > input{
+    width: 300px;
+    height: 30px;
+    border: 1px solid black;
+    border-radius: 8px;
+}
+
+.containerInputs > input[type = "text"]{
+    margin-bottom: 10px;
+    margin-top: 10px;
+}
+
+.containerInputs > input[type = "submit"]{
+    padding: 10px;
+    background-color: #011526;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+    height: 40px;
+    width: 200px;
+}
+
+.containerInputs > input[type = "submit"]:hover{
+    background-color: #02305e;
+    width: 300px;
+    transition: 0.6s;
+}
+
+#containerResultado{
+    background-color: rgba(240, 248, 255, 0.506);
+    width: 300px;
+    margin-top: 30px;
+    padding: 20px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+}

@@ -8,6 +8,19 @@
     <script src="js/script.js" defer></script>
 </head>
 <body>
-    
+    <div class="containerAll">
+        <h1>Gerador de QR Code</h1>
+        <p>Insira uma URL ou texto para criar o QR Code</p>
+
+        <div class="containerInputs">
+            <input type="text" name="text" id="texto" placeholder="Digite seu texto" style="padding: 5px;" required>
+            <input type="submit" id="btnGerar" value="Gerar QR Code">
+        </div>
+    </div>
+
+    <div id="containerResultado">
+        <p id="loading" style="display: none;">Gerando seu QR Code....</p>
+
+    </div>
 </body>
 </html>
